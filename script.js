@@ -84,4 +84,6 @@ searchButton.addEventListener("click", function () {
 
 clearLocal.addEventListener("click", function () {
   clearLocalStorage();
+  dataArray.length = 0;
+  fetchStoredUser();
 });

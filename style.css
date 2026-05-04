@@ -1,15 +1,15 @@
 :root {
-  --bg: #FFD166; /* Sunny Yellow */
-  --ink: #073B4C; /* Deep Blue-Black */
-  --card: #FFFFFF;
-  --accent-1: #06D6A0; /* Mint */
-  --accent-2: #EF476F; /* Pink */
-  --accent-3: #118AB2; /* Blue */
+  --bg: #ffd166; /* Sunny Yellow */
+  --ink: #073b4c; /* Deep Blue-Black */
+  --card: #ffffff;
+  --accent-1: #06d6a0; /* Mint */
+  --accent-2: #ef476f; /* Pink */
+  --accent-3: #118ab2; /* Blue */
 }
 
 body {
   background-color: var(--bg);
-  font-family: 'Comic Sans MS', 'Chalkboard SE', sans-serif; 
+  font-family: "Comic Sans MS", "Chalkboard SE", sans-serif;
   padding: 40px;
   color: var(--ink);
 }
@@ -28,6 +28,9 @@ body {
   outline: none;
   border-radius: 4px;
 }
+#myInput ::placeholder {
+  font-family: "Comic Sans MS", "Chalkboard SE", sans-serif;
+}
 
 .button-group {
   margin: 20px 0;
@@ -44,8 +47,13 @@ button {
   transition: 0.1s;
 }
 
-#searchButton { background: var(--accent-1); }
-#clearLocal { background: var(--accent-2); font-size: 0.8rem; }
+#searchButton {
+  background: var(--accent-1);
+}
+#clearLocal {
+  background: var(--accent-2);
+  font-size: 0.8rem;
+}
 
 button:active {
   transform: translate(4px, 4px);
@@ -71,8 +79,14 @@ button:active {
   padding: 5px 0;
 }
 
-.label { font-weight: bold; color: var(--accent-3); }
-.value { font-family: monospace; font-weight: bold; }
+.label {
+  font-weight: bold;
+  color: var(--accent-3);
+}
+.value {
+  font-family: monospace;
+  font-weight: bold;
+}
 
 #mySearches {
   margin-top: 50px;
@@ -86,4 +100,42 @@ button:active {
   padding: 5px 10px;
   font-size: 0.8rem;
   box-shadow: 2px 2px 0px var(--ink);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 600px) {
+  body {
+    padding: 20px; /* Less padding so content has more room */
+  }
+
+  .container {
+    width: 100%;
+  }
+
+  #myInput {
+    font-size: 1rem; /* Slightly smaller text for mobile */
+    padding: 12px;
+  }
+
+  .button-group {
+    flex-direction: column; /* Stack buttons vertically */
+    gap: 15px;
+  }
+
+  button {
+    width: 100%; /* Full width buttons for easier tapping */
+    padding: 15px;
+  }
+
+  #displayUserData {
+    padding: 15px;
+    margin-top: 20px;
+    box-shadow: 8px 8px 0px var(--ink); /* Slightly smaller shadow for smaller screens */
+  }
+
+  .stat-item {
+    flex-direction: column; /* Stack Label and Value */
+    align-items: flex-start;
+    gap: 2px;
+  }
 }
